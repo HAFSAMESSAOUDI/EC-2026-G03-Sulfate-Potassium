@@ -1,46 +1,60 @@
+# Application Streamlit — Procédé K₂SO₄
 
-# Application web Python — Procédé K₂SO₄
+Le projet est organisé en deux couches :
 
-## Lancer l'application sous Windows
+- `Python/` : package scientifique canonique (`k2so4`), qui contient les équations, modèles et calculs.
+- `GUI/` : interface Streamlit, qui collecte les paramètres, appelle la façade applicative et présente les résultats.
 
-1. Installer Python 3.10 ou une version plus récente.
-2. Ouvrir PowerShell dans le dossier du projet.
-3. Créer un environnement virtuel :
+`Python/src/k2so4/application.py` est la façade entre les deux parties. `GUI/app.py` ne recalcule pas la réaction ni le bilan matière. `GUI/engine.py` est conservé uniquement comme adaptateur de compatibilité et délègue les calculs au package scientifique.
 
-```powershell
+## Installation
+
+Depuis le dossier racine du projet :
+
+```bash
 python -m venv .venv
-.venv\Scripts\activate
 ```
 
-4. Installer les bibliothèques :
+Windows PowerShell :
 
 ```powershell
-pip install -r requirements.txt
+.venv\Scripts\Activate.ps1
+pip install -r Python/requirements.txt
+pip install -e ./Python
+pip install -r GUI/requirements.txt
 ```
 
-5. Démarrer l'application :
+Linux / macOS :
 
-```powershell
-streamlit run app.py
+```bash
+source .venv/bin/activate
+pip install -r Python/requirements.txt
+pip install -e ./Python
+pip install -r GUI/requirements.txt
 ```
 
-L'application s'ouvrira dans le navigateur, généralement à l'adresse `http://localhost:8501`.
+## Lancer l'interface
 
-## Contenu
+Depuis la racine du projet :
 
-- `app.py` : application interactive Streamlit.
-- `data/Resultats_Simulation_DWSIM_K2SO4.xlsx` : classeur de référence fourni.
-- `requirements.txt` : dépendances Python.
+```bash
+streamlit run GUI/app.py
+```
 
-## Fonctionnalités
+## Lancer le moteur sans interface
 
-- Modification des débits d'alimentation.
-- Modification de la conversion et du taux de recyclage.
-- Calcul stœchiométrique de l'avancement et du K₂SO₄.
-- Bilans matière et débits des courants.
-- Comparaison avec les valeurs DWSIM du classeur.
-- Études paramétriques et export CSV.
+```bash
+python Python/scripts/run_simulation.py
+```
 
-## Limite scientifique essentielle
+## Lancer les tests
 
-Cette version est un modèle stœchiométrique global simplifié conçu pour comparer les calculs Python au cas DWSIM du classeur. Elle ne calcule pas la solubilité, la sursaturation, la nucléation ou la croissance des cristaux. Le modèle DWSIM de référence utilise Raoult's Law sans ions et un séparateur idéal ; il ne représente donc pas une simulation thermodynamique rigoureuse de la cristallisation.
+```bash
+python -m pytest Python/tests -q
+```
+
+Le classeur `Python/data/Resultats_Simulation_DWSIM_K2SO4.xlsx` est utilisé pour charger les valeurs de référence de la feuille `Resume`. Les références DWSIM sont documentées dans le classeur comme des valeurs relevées manuellement sur des captures d'écran, et non comme un export natif.
+
+## Périmètre scientifique
+
+Le cas de base conserve le modèle stœchiométrique, la séparation idéale et le splitter déjà présents dans `Python/src/k2so4/`. Les modules de solubilité, d'équilibre et de cristallisation restent des modules génériques qui nécessitent des données expérimentales ou bibliographiques vérifiées avant d'être utilisés dans une simulation prédictive.
