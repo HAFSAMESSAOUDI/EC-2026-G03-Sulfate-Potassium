@@ -124,28 +124,28 @@ Captures d'écran de l'application
 Les captures suivantes doivent illustrer les principales parties
 de l'interface.
 
-.. figure:: _static/gui/interface_principale.png
+.. figure:: _static/GUI/interface_principale.png
    :alt: Interface principale de l'application K-SIM
    :align: center
    :width: 90%
 
    Figure : Interface principale de l'application K-SIM.
 
-.. figure:: _static/gui/parametres_entree.png
+.. figure:: _static/GUI/parametres_entree.png
    :alt: Paramètres d'entrée de l'application
    :align: center
    :width: 90%
 
    Figure : Zone de saisie des paramètres opératoires.
 
-.. figure:: _static/gui/resultats.png
+.. figure:: _static/GUI/resultats.png
    :alt: Résultats et indicateurs de performance
    :align: center
    :width: 90%
 
    Figure : Affichage des indicateurs et des résultats du calcul.
 
-.. figure:: _static/gui/graphiques.png
+.. figure:: _static/GUI/graphiques.png
    :alt: Graphiques de visualisation des résultats
    :align: center
    :width: 90%

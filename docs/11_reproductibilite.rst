@@ -1,4 +1,3 @@
-
 Reproduction du travail
 =======================
 
@@ -65,50 +64,51 @@ Une organisation indicative du projet est présentée ci-dessous :
 
 .. code-block:: text
 
- K2SO4_Project/
-├── DWSIM/
-│   ├── simulation_K2SO4.dwxmz
-│   └── rapports_simulation/
-├── Python/
-│   ├── README.md
-│   ├── data/
-│   │   └── Resultats_Simulation_DWSIM_K2SO4.xlsx
-│   ├── pyproject.toml
-│   ├── requirements.txt
-│   ├── scripts/
-│   │   └── run_simulation.py
-│   ├── src/
-│   │   └── k2so4/
-│   └── tests/
-│       ├── test_application.py
-│       ├── test_crystallization.py
-│       ├── test_mass_balance.py
-│       └── test_stoichiometry.py
-├── GUI/
-│   ├── app.py
-│   ├── engine.py
-│   ├── schema.py
-│   └── style.css
-├── Resultats/
-│   ├── comparaison.csv
-│   ├── resultats_python.csv
-│   └── resultats_dwsim.csv
-└── docs/
-    ├── conf.py
-    ├── index.rst
-    ├── context.rst
-    ├── procede.rst
-    ├── thermodynamique.rst
-    ├── methodologie.rst
-    ├── dwsim.rst
-    ├── python.rst
-    ├── gui.rst
-    ├── resultat.rst
-    ├── optimisation.rst
-    ├── conclusion.rst
-    ├── reproductibilite.rst
-    ├── references.rst
-    └── _static/
+   K2SO4_Project/
+   ├── DWSIM/
+   │   ├── simulation_K2SO4.dwxmz
+   │   └── rapports_simulation/
+   ├── Python/
+   │   ├── README.md
+   │   ├── data/
+   │   │   └── Resultats_Simulation_DWSIM_K2SO4.xlsx
+   │   ├── pyproject.toml
+   │   ├── requirements.txt
+   │   ├── scripts/
+   │   │   ├── run_simulation.py
+   │   │   └── export_docs_csv.py
+   │   ├── src/
+   │   │   └── k2so4/
+   │   └── tests/
+   │       ├── test_application.py
+   │       ├── test_crystallization.py
+   │       ├── test_mass_balance.py
+   │       └── test_stoichiometry.py
+   ├── GUI/
+   │   ├── app.py
+   │   ├── engine.py
+   │   ├── schema.py
+   │   └── style.css
+   ├── Resultats/
+   │   ├── comparaison.csv
+   │   ├── resultats_python.csv
+   │   └── resultats_dwsim.csv
+   └── docs/
+       ├── conf.py
+       ├── index.rst
+       ├── 01_contexte.rst
+       ├── 02_procede_pfd.rst
+       ├── 03_modelisation.rst
+       ├── 04_dwsim.rst
+       ├── 05_python.rst
+       ├── 06_gui.rst
+       ├── 07_resultats.rst
+       ├── 08_optimisation.rst
+       ├── 09_conclusion.rst
+       ├── 10_references.rst
+       ├── 11_reproductibilite.rst
+       ├── data/
+       └── _static/
 
 Cette arborescence représente l'organisation logique des ressources.
 Les noms des fichiers doivent être adaptés à la version finale
@@ -192,7 +192,7 @@ Procédure de reproduction
 -------------------------
 
 Étape 1 : simulation sous DWSIM
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 1. Ouvrir le fichier de simulation DWSIM fourni dans le dossier
    ``DWSIM/``.
@@ -208,7 +208,7 @@ Les résultats doivent être conservés avec les unités et les conditions
 opératoires correspondantes.
 
 Étape 2 : exécution du modèle Python
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Depuis le répertoire principal du projet, créer un environnement
 virtuel :
@@ -222,25 +222,23 @@ Installer les dépendances nécessaires :
 
 .. code-block:: powershell
 
-   python -m pip install -r requirements.txt
+   python -m pip install -r Python/requirements.txt
 
 Vérifier que les fichiers de données et les modules nécessaires
 sont présents.
 
-Exécuter ensuite le script principal du modèle Python :
+Exécuter ensuite le script principal du modèle Python (cas de base
+et comparaison avec la référence DWSIM) :
 
 .. code-block:: powershell
 
-   python Python/nom_du_script_principal.py
-
-Le nom de la commande doit être remplacé par celui du véritable
-script d'exécution du projet.
+   python Python/scripts/run_simulation.py
 
 Vérifier les messages affichés, la convergence des calculs
 et la cohérence des bilans matière.
 
 Étape 3 : génération et sauvegarde des résultats
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Les résultats obtenus doivent être enregistrés dans le dossier
 ``Resultats/``.
@@ -257,11 +255,19 @@ Les fichiers doivent notamment contenir :
 Le fichier ``comparaison.csv`` est ensuite utilisé pour présenter
 les indicateurs comparatifs dans la documentation.
 
+Les tableaux des études paramétriques de la documentation sont lus
+depuis le dossier ``docs/data/``. Ils sont générés par le script
+suivant :
+
+.. code-block:: powershell
+
+   python Python/scripts/export_docs_csv.py
+
 Il est recommandé de conserver un fichier distinct pour chaque
 scénario afin de ne pas mélanger les résultats.
 
 Étape 4 : lancement de l'interface graphique
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 L'interface graphique K-SIM est développée avec Streamlit.
 
@@ -283,26 +289,25 @@ L'utilisateur peut ensuite :
 * exporter les résultats lorsque cette fonctionnalité est disponible.
 
 Étape 5 : génération de la documentation Sphinx
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Installer les dépendances de documentation :
-
-.. code-block:: powershell
-
-   python -m pip install sphinx furo
-
-Se placer dans le dossier contenant ``conf.py`` et les fichiers
-``.rst``, puis exécuter :
+Installer Sphinx :
 
 .. code-block:: powershell
 
-   python -m sphinx -b html . _build/html
+   python -m pip install sphinx
+
+Depuis le répertoire principal du projet, exécuter :
+
+.. code-block:: powershell
+
+   python -m sphinx -n -W --keep-going -b html docs docs/_build/html
 
 La documentation HTML générée est disponible dans :
 
 .. code-block:: text
 
-   _build/html/index.html
+   docs/_build/html/index.html
 
 Ouvrir ce fichier dans un navigateur pour consulter la documentation.
 
@@ -424,4 +429,3 @@ Pour garantir une meilleure traçabilité, il est recommandé
 de conserver les fichiers d'entrée, les résultats numériques,
 les versions logicielles et le commit Git correspondant
 à chaque version de l'étude.
-

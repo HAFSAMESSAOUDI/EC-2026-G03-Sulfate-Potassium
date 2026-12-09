@@ -6,7 +6,7 @@ Contexte et voies de production du K₂SO₄
 
 Le sulfate de potassium (sulphate of potash, SOP) est un engrais potassique sans chlore. Il peut être produit
 par plusieurs voies, décrites notamment dans la littérature brevets consultée pour ce projet
-(:ref:`références <refs-brevets>`) :
+(:ref:`10_references <refs-brevets>`) :
 
 .. list-table::
    :header-rows: 1
@@ -47,7 +47,7 @@ Réaction globale de conversion (cristallisation réactive) :
 
 **Cristallisation sélective** : dans la liqueur riche en MgCl₂, seul K₂SO₄ devient sursaturé ; il précipite donc
 sélectivement, tandis que le magnésium reste en solution. La quantité qui cristallise est fixée par la
-solubilité de K₂SO₄ dans cette liqueur (chapitre :doc:`thermodynamique`), et non par la stœchiométrie seule.
+solubilité de K₂SO₄ dans cette liqueur (chapitre :doc:`03_modelisation`), et non par la stœchiométrie seule.
 
 Stœchiométrie de référence
 --------------------------
@@ -101,5 +101,5 @@ relevés dans l'article, utilisés ici pour la validation, sont :
 
 .. note::
 
-   Les brevets cités dans le chapitre :doc:`references` décrivent le procédé industriel. Ce sont des documents
+   Les brevets cités dans le chapitre :doc:`10_references` décrivent le procédé industriel. Ce sont des documents
    techniques, pas des articles évalués par des pairs.

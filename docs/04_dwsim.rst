@@ -8,13 +8,12 @@ La simulation a été réalisée avec **DWSIM Patreon Edition**. Deux modèles o
 
 #. **Electrolyte NRTL** avec les ions K⁺, Mg²⁺, Cl⁻ et SO₄²⁻ : le calcul fonctionne, mais **le fichier ne peut pas
    être enregistré** (message d'erreur indiquant qu'un niveau d'abonnement supérieur est requis) et le calcul du
-   mélange a donné des valeurs incohérentes (courant à 200 K, entièrement solide). Cette version n'est donc
-   pas livrée ; les captures sont conservées en :ref:`annexe <annexe-enrtl>`.
+   mélange a donné des valeurs incohérentes (courant à 200 K, entièrement solide).
 #. **Raoult's Law**, sans ions : version **livrée**. Elle donne un bilan de matière correct mais ne modélise ni la
    solubilité ni la cristallisation.
 
 Compléments : la documentation de DWSIM indique que le package Electrolyte NRTL et le Precipitation Reactor
-sont réservés à l'édition Plus (voir :doc:`references`).
+sont réservés à l'édition Plus (voir :doc:`10_references`).
 
 Composés
 --------
@@ -36,8 +35,6 @@ créée avec le *Compound Creator*.
    :width: 90%
    :alt: Compound Creator, propriétés constantes de la schoénite
 
-   Compound Creator : propriétés constantes de la schoénite (état d'une capture intermédiaire ; les valeurs
-   finales sont celles du fichier ``Schoenite.json`` du dépôt).
 
 Réaction
 --------
@@ -122,15 +119,3 @@ Valeurs non exploitées
 Les températures (383 K, 959 K...), fractions de vapeur et puissances affichées par DWSIM avec Raoult (de
 l'ordre de −55 à −600 kW) sont des **artefacts** du modèle, du réacteur isotherme et des enthalpies de formation
 de type gaz idéal ; elles ne sont pas reportées. Seuls les débits et les compositions sont exploités.
-
-.. _annexe-enrtl:
-
-Annexe : essai avec Electrolyte NRTL
-------------------------------------
-
-.. figure:: _static/dwsim/enrtl_erreur_sauvegarde.png
-   :width: 90%
-   :alt: Erreur d'enregistrement avec Electrolyte NRTL
-
-   Message d'erreur à l'enregistrement du fichier avec le package Electrolyte NRTL (le message complet est
-   tronqué à l'écran). Résultats lus avant l'erreur : conversion de la réaction 99,939 %.

@@ -4,7 +4,7 @@ Modèle Python
 Architecture du code
 --------------------
 
-Le code se trouve dans le dossier ``python/`` du dépôt (documentation de l'API au chapitre :doc:`api`).
+Le code se trouve dans le dossier ``python/`` du dépôt
 
 .. list-table::
    :header-rows: 1
@@ -54,12 +54,6 @@ thermodynamiquement réalisable**.
 Effet de l'eau d'appoint
 ~~~~~~~~~~~~~~~~~~~~~~~~
 
-.. figure:: _static/figures/fig1_eau_appoint.png
-   :width: 95%
-   :alt: Effet de l'eau d'appoint
-
-   K₂SO₄ cristallisé en fonction de l'eau d'appoint (25 °C, recyclage 50 %).
-
 .. csv-table:: Effet de l'eau d'appoint (100 kg/h de schoénite, 37,0 kg/h de KCl, 25 °C)
    :file: data/eau.csv
    :header-rows: 1
@@ -88,12 +82,6 @@ concentrant la purge par évaporation, ce qui rejoint le thème du module (*éva
 
 Effet de la température
 ~~~~~~~~~~~~~~~~~~~~~~~
-
-.. figure:: _static/figures/fig2_temperature.png
-   :width: 85%
-   :alt: Effet de la température
-
-   Récupération de K et pureté en fonction de la température (eau d'appoint 150 kg/h).
 
 .. csv-table:: Effet de la température (eau d'appoint 150 kg/h)
    :file: data/temperature.csv

@@ -47,12 +47,6 @@ introduite avec une quantité initiale nulle et n'apparaît que si elle est surs
 Validation 1 : solubilité de K₂SO₄ dans l'eau et dans MgCl₂ (25 °C)
 ---------------------------------------------------------------------
 
-.. figure:: _static/figures/fig3_solubilite_K2SO4_MgCl2.png
-   :width: 85%
-   :alt: Solubilité de K2SO4 dans MgCl2
-
-   Solubilité de K₂SO₄ dans MgCl₂-H₂O à 25 °C calculée par le modèle (arcanite seule autorisée).
-
 .. csv-table:: Solubilité de K₂SO₄ calculée (25 °C)
    :file: data/solubilite.csv
    :header-rows: 1
@@ -69,21 +63,3 @@ Cas simulé : 50,0 g de minerai de léonite + 32,0 g de KCl + 82,5 g d'eau à 29
 est celle du tableau 1 de l'article (% massique : Mg 7,12 ; K 19,59 ; Na 0,82 ; Cl 3,15 ; S 16,55).
 L'eau d'hydratation du minerai (≈ 18,7 g pour 100 g) est **reconstituée par différence** et les insolubles
 (1,02 %) sont ignorés : ce sont des hypothèses du groupe.
-
-.. csv-table:: Récupération de potassium : modèle et article
-   :file: data/validation.csv
-   :header-rows: 1
-   :widths: 60, 20, 20
-
-.. figure:: _static/figures/fig4_validation_article.png
-   :width: 95%
-   :alt: Validation qualitative sur l'article
-
-   Validation qualitative : récupération de potassium en fonction de l'eau ajoutée et de la température.
-
-**Lecture.** Le modèle donne 63,8 % contre 58,88 % mesurés (écart de +4,9 points). L'écart est du bon ordre pour
-un calcul d'équilibre à partir de données de base de données, face à une expérience de laboratoire avec
-minerai impur, lavage et pertes mécaniques. Le modèle reproduit aussi la tendance que la récupération diminue
-quand on ajoute plus d'eau et quand la température augmente, ce qui va dans le sens de la recommandation de
-l'article de limiter l'eau à 1,1 fois le minimum calculé (sens de variation de l'article à vérifier sur ses
-figures). Il s'agit d'une validation **qualitative sur un point**, pas d'un ajustement.

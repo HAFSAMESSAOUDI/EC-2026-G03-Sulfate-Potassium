@@ -142,7 +142,7 @@ la cinétique de cristallisation et le dimensionnement détaillé des
 équipements ne sont pas étudiés de manière approfondie.
 
 Origine et statut des données
-----------------------------
+-----------------------------
 
 Il est important de distinguer les données industrielles, les données
 bibliographiques et les hypothèses utilisées pour construire les modèles.
