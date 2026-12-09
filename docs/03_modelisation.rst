@@ -47,9 +47,6 @@ introduite avec une quantité initiale nulle et n'apparaît que si elle est surs
 Validation 1 : solubilité de K₂SO₄ dans l'eau et dans MgCl₂ (25 °C)
 ---------------------------------------------------------------------
 
-.. csv-table:: Solubilité de K₂SO₄ calculée (25 °C)
-   :file: data/solubilite.csv
-   :header-rows: 1
 
 * Dans l'eau pure, le modèle donne **11,06 g de K₂SO₄ pour 100 g d'eau** à 25 °C ; la valeur de la littérature
   est de l'ordre de 11 g/100 g (valeur de mémoire, **à vérifier** dans un handbook).

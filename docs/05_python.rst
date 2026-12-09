@@ -83,10 +83,6 @@ concentrant la purge par évaporation, ce qui rejoint le thème du module (*éva
 Effet de la température
 ~~~~~~~~~~~~~~~~~~~~~~~
 
-.. csv-table:: Effet de la température (eau d'appoint 150 kg/h)
-   :file: data/temperature.csv
-   :header-rows: 1
-
 Le rendement diminue quand la température augmente, ce qui rejoint le sens de variation de l'étude de validation.
 À partir de 30 °C, avec 150 kg/h d'eau, de la schoénite reste non dissoute : la dépendance en température de ces
 résultats dépend des données de ``pitzer.dat`` pour la schoénite et doit être **confirmée** avant toute
