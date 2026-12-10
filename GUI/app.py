@@ -278,6 +278,8 @@ with tab4:
 
 st.divider()
 st.caption(
-    "Projet académique — Simulation comparative DWSIM / Python • "
+      "Projet académique — Simulation comparative DWSIM / Python | "
+    "Groupe G03 – Sulfate de potassium (K₂SO₄)  \n"
+    "Réalisé par : Aicha ABOUZIA et Nouhaila HAJJAJE  \n"
     "Les résultats sont indicatifs et dépendent des hypothèses renseignées."
 )
