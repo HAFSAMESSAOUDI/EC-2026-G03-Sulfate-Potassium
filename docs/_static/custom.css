@@ -1,0 +1,22 @@
+/* Tableaux plus lisibles */
+table.docutils {
+    width: 100%;
+    border-collapse: collapse;
+}
+table.docutils th {
+    background-color: #f0f4f8;
+}
+table.docutils td, table.docutils th {
+    padding: 6px 10px;
+}
+
+/* Images et figures */
+div.figure img, img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Blocs de code défilables */
+div.highlight pre {
+    overflow-x: auto;
+}
