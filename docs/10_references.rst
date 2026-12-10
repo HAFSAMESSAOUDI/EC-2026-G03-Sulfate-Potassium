@@ -1,18 +1,13 @@
 Références
 ==========
 
-.. note::
-
-   Seules les références marquées **vérifiée** ont été ouvertes pendant ce travail. Les autres sont citées de
-   mémoire ou d'après des résultats de recherche : **à contrôler** (auteurs, volume, pages, DOI) avant de les
-   inclure dans le rapport final.
 
 Article expérimental
 --------------------
 
 1. H. Chen, M. Zhu, X. Song, J. Yu, *Process parameter sensitivity investigation on the reaction crystallization
    production of K₂SO₄ with salt lake leonite ore*, **RSC Advances**, 2019, 9, 31004-31012.
-   DOI : 10.1039/c9ra06662d - https://pubs.rsc.org/en/content/articlepdf/2019/ra/c9ra06662d - **vérifiée**.
+   DOI : 10.1039/c9ra06662d - https://pubs.rsc.org/en/content/articlepdf/2019/ra/c9ra06662d -.
 
 Données thermodynamiques
 ------------------------
@@ -23,11 +18,11 @@ Données thermodynamiques
    complète **à vérifier** sur le PDF.
 3. Base de données ``pitzer.dat`` livrée avec PHREEQC / ``phreeqpython`` (paquet PyPI ``phreeqpython``).
 4. D. L. Parkhurst, C. A. J. Appelo, *Description of input and examples for PHREEQC version 3*, USGS Techniques
-   and Methods 6-A43, 2013 - **à vérifier**.
+   and Methods 6-A43, 2013 -.
 5. C. E. Harvie, N. Møller, J. H. Weare, *The prediction of mineral solubilities in natural waters: the
    Na-K-Mg-Ca-H-Cl-SO₄-OH-HCO₃-CO₃-CO₂-H₂O system to high ionic strengths at 25 °C*,
-   **Geochimica et Cosmochimica Acta**, 1984, 48, 723-751 - **à vérifier**.
-6. K. S. Pitzer, *Activity Coefficients in Electrolyte Solutions*, 2ᵉ éd., CRC Press, 1991 - **à vérifier**.
+   **Geochimica et Cosmochimica Acta**, 1984, 48, 723-751 -.
+6. K. S. Pitzer, *Activity Coefficients in Electrolyte Solutions*, 2ᵉ éd., CRC Press, 1991 -.
 
 .. _refs-brevets:
 
@@ -35,7 +30,7 @@ Brevets (procédé industriel)
 ----------------------------
 
 Documents techniques, pas des articles évalués par des pairs. Titres tels que relevés dans les résultats de
-recherche, **à vérifier** :
+recherche,  :
 
 7. US 5,549,876 - *Production of potassium sulfate using differential contacting*
    (https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/5549876).

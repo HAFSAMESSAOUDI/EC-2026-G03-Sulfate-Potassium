@@ -253,7 +253,7 @@ with tab3:
 
 with tab4:
     st.markdown("### Équation chimique utilisée")
-    st.latex(r"K_2SO_4\cdot MgSO_4\cdot 6H_2O + 2KCl \\rightarrow 2K_2SO_4 + MgCl_2 + 6H_2O")
+    st.latex(r"K_2SO_4\cdot MgSO_4\cdot 6H_2O + 2KCl \rightarrow 2K_2SO_4 + MgCl_2 + 6H_2O")
     st.markdown(
         """
 **Hypothèses du modèle Python**
