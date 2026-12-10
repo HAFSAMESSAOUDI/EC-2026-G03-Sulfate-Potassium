@@ -253,7 +253,7 @@ with tab3:
 
 with tab4:
     st.markdown("### Équation chimique utilisée")
-    st.latex(r"K_2SO_4\cdot MgSO_4\cdot 6H_2O + 2KCl \\rightarrow 2K_2SO_4 + MgCl_2 + 6H_2O")
+    st.latex(r"K_2SO_4\cdot MgSO_4\cdot 6H_2O + 2KCl \rightarrow 2K_2SO_4 + MgCl_2 + 6H_2O")
     st.markdown(
         """
 **Hypothèses du modèle Python**
@@ -278,6 +278,8 @@ with tab4:
 
 st.divider()
 st.caption(
-    "Projet académique — Simulation comparative DWSIM / Python • "
+      "Projet académique — Simulation comparative DWSIM / Python | "
+    "Groupe G03 – Sulfate de potassium (K₂SO₄)  \n"
+    "Réalisé par : Aicha ABOUZIA et Nouhaila HAJJAJE  \n"
     "Les résultats sont indicatifs et dépendent des hypothèses renseignées."
 )

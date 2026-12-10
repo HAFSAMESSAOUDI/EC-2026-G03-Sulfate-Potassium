@@ -77,10 +77,3 @@ Ne duplique pas les équations dans `GUI/app.py` : importe-les depuis ce package
 
 `src/k2so4/application.py` fournit la façade utilisée par `GUI/app.py`. Elle orchestre les fonctions de réaction, de bilan matière, de comparaison DWSIM et d’étude paramétrique sans recopier leurs équations. L’interface envoie `conversion_fraction` comme fraction de l’avancement stœchiométrique maximal ; la conversion effective de la schoénite est calculée par le modèle de stœchiométrie.
 
-## 8. Développement futur
-
-1. Remplacer les valeurs de référence manuelles par un export CSV DWSIM vérifié.
-2. Ajouter une table de solubilité K₂SO₄ (température, solubilité) avec source et domaine de validité.
-3. Vérifier l'équilibre de phase et les effets des ions K⁺, Mg²⁺, Cl⁻ et SO₄²⁻.
-4. Identifier expérimentalement les constantes cinétiques avant d'activer nucléation et croissance.
-5. Ajouter un modèle de séparation avec efficacité mesurée plutôt qu'une récupération idéale.
